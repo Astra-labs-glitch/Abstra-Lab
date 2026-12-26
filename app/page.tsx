@@ -113,7 +113,7 @@ export default async function Home() {
                 See how to join →
               </Link>
             </p>
-            <p className="ax-dim" style={{ fontSize: 14, marginBottom: 0 }} data-edit-key="home.the-crew-at-the">{t("home.the-crew-at-the", "The crew at the Launch Canada hall, August 2026. Faculty advisor: Prof. Houman Hakima. Photos by Wendy Liu.")}</p>
+            <p className="ax-dim" style={{ fontSize: 14, marginBottom: 0 }} data-edit-key="home.the-crew-at-the">{t("home.the-crew-at-the", "The crew at the Launch Canada hall, August 2026. Photos by Wendy Liu.")}</p>
           </div>
         </div>
       </section>
